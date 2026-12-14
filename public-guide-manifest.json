@@ -1,0 +1,1164 @@
+{
+  "source": "https://xn----8sbhhqijddjgdebdz2c2o.xn--p1ai",
+  "pages": 278,
+  "static_files": 10,
+  "missing": [
+    "guide/enciklopediya-sovmestimosti/topics.json",
+    "guide/muzhchina-red-flag/voprosy/manifest-a.json",
+    "guide/muzhchina-red-flag/voprosy/manifest-b.json"
+  ],
+  "files": [
+    {
+      "path": "guide/22-energii/editorial.css",
+      "sha256": "34a774df5cd669358dbf232e90ef02ea099bea53d868c406946108d8152f5f9f"
+    },
+    {
+      "path": "guide/22-energii/energy-1/index.html",
+      "sha256": "e075368d832e673604d1934151edb4883f2881063a41bfecc8b30c095be8c2a4"
+    },
+    {
+      "path": "guide/22-energii/energy-10/index.html",
+      "sha256": "6e5aef50612ba756f1e0774e586301d0de50d4e02f2bbe491f3c3f89f435bc21"
+    },
+    {
+      "path": "guide/22-energii/energy-11/index.html",
+      "sha256": "4c72e6cd2bc3ac57e1ec2caf058d2b2c492e6ce44288acf3aed6fbe256b658e8"
+    },
+    {
+      "path": "guide/22-energii/energy-12/index.html",
+      "sha256": "f622ae7a616673035ef119190bf49ad2f23cb69cf3d2937cc85484068b865dda"
+    },
+    {
+      "path": "guide/22-energii/energy-13/index.html",
+      "sha256": "43a28b43852338f9ca3c74538042c0997000ecf43fe1345f65a84a7cec4fcc89"
+    },
+    {
+      "path": "guide/22-energii/energy-14/index.html",
+      "sha256": "1da0e0c38c96a4a402b40b77afae995fd1894e001e0b9d77f093ab6965e69d94"
+    },
+    {
+      "path": "guide/22-energii/energy-15/index.html",
+      "sha256": "7f7785d32a629db75802d2de6809f747e7df4d757a4a52db5f0c7d09eb9fdee7"
+    },
+    {
+      "path": "guide/22-energii/energy-16/index.html",
+      "sha256": "1528f1b056fd5ca61c601f2e4166988f2480f359f1e5c28e3f240691710aa66f"
+    },
+    {
+      "path": "guide/22-energii/energy-17/index.html",
+      "sha256": "2f0d3b32d5c5048e1ce50f217ad6237666e40206856586c411b10da5470c117f"
+    },
+    {
+      "path": "guide/22-energii/energy-18/index.html",
+      "sha256": "e2573a5cdb109f7a7c9db2ced68c6572a6289396228ee77c0edbab0b32c1ef58"
+    },
+    {
+      "path": "guide/22-energii/energy-19/index.html",
+      "sha256": "863b286767fcb368002449b8d2dadbf51fffd37cd074da51102712f792ca768a"
+    },
+    {
+      "path": "guide/22-energii/energy-2/index.html",
+      "sha256": "0fa0a8ff399acd76e890f45ef87a39661babf00bd154d94ccb75fbc065706df9"
+    },
+    {
+      "path": "guide/22-energii/energy-20/index.html",
+      "sha256": "768a7520fe523f2cae380db72624b486c992bdf9b1bb05562774354ad327df82"
+    },
+    {
+      "path": "guide/22-energii/energy-21/index.html",
+      "sha256": "19eb00e55bce0d92e20cdba9a2d3d9aa20080b8055eac8976a195a3c752066e8"
+    },
+    {
+      "path": "guide/22-energii/energy-22/index.html",
+      "sha256": "ed4f137595fc32ce26766af379c56f6846af7e2985fc76e67cfe1656aacad7a0"
+    },
+    {
+      "path": "guide/22-energii/energy-3/index.html",
+      "sha256": "bc0204a726a8893d065b686e1273601ae71e306b8bc055a543d992607f2c08a2"
+    },
+    {
+      "path": "guide/22-energii/energy-4/index.html",
+      "sha256": "2a1f34da55e5c1e7c8a65a9dab389cdc0bca925403cbc632f40b0d46a280abae"
+    },
+    {
+      "path": "guide/22-energii/energy-5/index.html",
+      "sha256": "b1f3f683c22d2912158e998ca29ef53b31ac1fdbb5eeb08c796f20727a41b03b"
+    },
+    {
+      "path": "guide/22-energii/energy-6/index.html",
+      "sha256": "ea02a54fe877ed88b7be9d02450ac5fca1b55cebf9a41db95b0169a564ebfd9d"
+    },
+    {
+      "path": "guide/22-energii/energy-7/index.html",
+      "sha256": "41e473151e0a3dacc0570397e6dbbb91879c96e55dca4d4e2226655df0428a6e"
+    },
+    {
+      "path": "guide/22-energii/energy-8/index.html",
+      "sha256": "3d3266cfe5f8d8c152fe84b14df4a5aecdaca76d2159f94fbae9d800cf831b8d"
+    },
+    {
+      "path": "guide/22-energii/energy-9/index.html",
+      "sha256": "ce3a41d7b2afffe51bcf1da82c0a78eca453eb148926d33a1f81e13127c93e7a"
+    },
+    {
+      "path": "guide/22-energii/index.html",
+      "sha256": "fa58965048f1d1de66add3a29b413b7b7d720678b16a66a97787467a10aa036d"
+    },
+    {
+      "path": "guide/22-energii/symbols.svg",
+      "sha256": "19bea4458cbc8720229fef35adfb5222f535687315bf3e45ba888a4d3e0e6d6a"
+    },
+    {
+      "path": "guide/angelskaya-numerologiya/index.html",
+      "sha256": "2e975ca5f3ad913fd9a05a74c4f7c686e678a0c90c958070ee5cc05b168d7d73"
+    },
+    {
+      "path": "guide/articles.js",
+      "sha256": "1957dd7799f202f5de2355eafd6d5d55b31038c744247d35ffab25637559529f"
+    },
+    {
+      "path": "guide/chislo-zhiznennogo-puti/index.html",
+      "sha256": "9c94502e14e93c696c5d4024ac7fb29db8f43b4d69077888438ad8f262d71bf6"
+    },
+    {
+      "path": "guide/denezhnye-ritualy/index.html",
+      "sha256": "7d40515b027fdd9f3a785f71a5eb5a4232696c6b52a0a73632cbfcac2e258a1a"
+    },
+    {
+      "path": "guide/denezhnyi-kod-po-date/index.html",
+      "sha256": "1e9fcd4dd2364ce8f76485fc93ac50b1026c2f202c3ddd20552b7f51e8e7c9e2"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/index.html",
+      "sha256": "98a1539f6c10aba8da2a25d4426a70e88ec53f96bed73a5a89b45415c329367a"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/month-1/index.html",
+      "sha256": "931bc611fae996dd0420d8c7361bd3c79b7e9708acc1f0d06cb65ce078f34a2e"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/month-2/index.html",
+      "sha256": "ee460d30415f7ee4980e75ab50261266809811370740481ef6df8e1d39c1db48"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/month-3/index.html",
+      "sha256": "a7faacb1404720727dd1563190a301d7c4a8e1f9ea09ff9fef543fe546261fd5"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/month-4/index.html",
+      "sha256": "ade4846f7d4f53a08f0e0d99ffb7b12d79a2a630975aba1b4daafc00c19dd260"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/month-5/index.html",
+      "sha256": "4e2a4fdfd8abd895738de331a21a981838c35db069090166f267151287abbc31"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/month-6/index.html",
+      "sha256": "00c2b7992e93ff40ce1e14be343c9dc6e572d305a778dc9c7947b691c712716d"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/month-7/index.html",
+      "sha256": "a321fb5c041a69a09a5d691f29f8af256ac9c3737fa368ff6d60abc6a0ff4a20"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/month-8/index.html",
+      "sha256": "cf4651b769e512cf085187b7c97403bf5b1951b0a3845cf6c87ed37d5cc7f40e"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/month-9/index.html",
+      "sha256": "a00354ca4a303a26539cc6a38bba9ee3470c0d5d43ec20ae960d2369872a1627"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1-month-1/index.html",
+      "sha256": "e3e51ba0e114a99456c7c717b04fdefc504a9eee68dc37fe5e5ff560b4896762"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1-month-2/index.html",
+      "sha256": "86d3c471f32e9b4a86d092799e5845b7b90117fc3717476a2b24e94f182a31f9"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1-month-3/index.html",
+      "sha256": "a33b53d8311bd04923d0e2a8f7f2e01ca62784a0ac9324593363ad91aa4152f2"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1-month-4/index.html",
+      "sha256": "7271b10172a9511a88eb22f7b5335af7eaf510020439e9cbf00946b40accccb6"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1-month-5/index.html",
+      "sha256": "918bca599969ae696f146937abf76bf7624de1090e3166bfb273417ee20a7a9e"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1-month-6/index.html",
+      "sha256": "df434b0ebcefefebee1ebb2c58f49e9c9458298fa29a82e2b95ba20991eb12c2"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1-month-7/index.html",
+      "sha256": "3a95c816171f45e5e9616738278d30cbe2e1b81a1abe408e27404c2d588a09d6"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1-month-8/index.html",
+      "sha256": "cf18b7fda38a169f6ce951ae9c9a617db641c1d06b1f3e3cb013d202c5fdb3be"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1-month-9/index.html",
+      "sha256": "cb9c3b3ab8ba4dae3a9c470ced82ed6c413e82c06ca5aa72275489e04b745df9"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-1/index.html",
+      "sha256": "76841880bfd48fa2ebb2553215564b8ca77ddb74d894368c8799f8cf0c22536b"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2-month-1/index.html",
+      "sha256": "df13efced59664954c94dcc34ba78dfb01e5e31ed3f219c1c7392261bc3ac3bc"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2-month-2/index.html",
+      "sha256": "585268ba0877bfa5582ba1e5900a334ca73043ff3fd9ffdc7fbb298793d1ef15"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2-month-3/index.html",
+      "sha256": "7971d447403978f095ece081be0f20f74c2cb4ca4ea9a0e7831b0eb482c667e9"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2-month-4/index.html",
+      "sha256": "ad625d535974cf8a0ae48df47fe86293e06cd3b9e74a9231590a4c2b3eac042e"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2-month-5/index.html",
+      "sha256": "3db45fd87b3509df4a606e95254daceb90a48ce327115964df15b9ce68acafac"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2-month-6/index.html",
+      "sha256": "0255f3db1d44735864e94efd4a1366a752394a8e1d0d2bceab1ebed9d9dfc569"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2-month-7/index.html",
+      "sha256": "6fabf0c6757772a7a19c5f3bf1011bde6200eccd5c74fd8f7885f7c6eb9e55fd"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2-month-8/index.html",
+      "sha256": "9e3e7321d004baffc9d4d9291a2b84871dc4976d3b915547e4ac568c2bb58fe8"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2-month-9/index.html",
+      "sha256": "fb610324a4ba23cca922190854d62a560abf59e9601e7ead53fc620531e8e19a"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-2/index.html",
+      "sha256": "baa9b51aadb4ac3963dc6e27beaf8f0b5b951e1202aff29269d55632a22d6974"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3-month-1/index.html",
+      "sha256": "aad0c6cd03c78a81ec30b2a229febc5820ae3057be15250793caa685f9b793fa"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3-month-2/index.html",
+      "sha256": "c5b829bb4cfd0c5e1a33d15f7da0bc2a9e33fa3072b6ab51c2e4a372301303de"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3-month-3/index.html",
+      "sha256": "db72300b83ecd38d1159d9773279a897dc378b9f843d0a2a8999c27502325b55"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3-month-4/index.html",
+      "sha256": "f47be7864f7af05da2e03c6a4178fd87af7251386182f6f11fe401c570bbf9d4"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3-month-5/index.html",
+      "sha256": "553c7783429f5285c976f82f71e5b30f45952389d367a5551b833c11b064001d"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3-month-6/index.html",
+      "sha256": "aafbf6df7bd0f1856d7ae454de4d2974e547e8ca1359e2af03f5814e87db5f08"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3-month-7/index.html",
+      "sha256": "c219e1bb573b8f45468f77c31dc5187236a0ed9a235af85f0f0cf06c1d248c79"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3-month-8/index.html",
+      "sha256": "d1d16ac0afd12f2c701f7e678be21ae61f67d37cda19f48574d441ad6a06011f"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3-month-9/index.html",
+      "sha256": "c63d1fafa636a31bbb2246ed52e348eb7568582cfd160571bb4522bc2392588f"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-3/index.html",
+      "sha256": "d04ac3ded996f1ade20f3b565042996a34fb20811d2e15a634243ae08128315a"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4-month-1/index.html",
+      "sha256": "e6ba2ac244eb1b48d7624880d445361d55a0167dfb2bf3d8e9be108b13d984a5"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4-month-2/index.html",
+      "sha256": "9bb0447e8716e7f56abfc912c220d0278e335e72fc50576fe5dd802105c78817"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4-month-3/index.html",
+      "sha256": "76f5437ac3b850146b707d3ddeae19b39045476a2dcb41b607fbe4ea3518352a"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4-month-4/index.html",
+      "sha256": "836cc903577215f247889dfbcb6d3a6d591b275e97827568e4af4a2cafe5555e"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4-month-5/index.html",
+      "sha256": "75e65b6c4ec992aedada9fb0a353d87ad948f92fbc0d7f508f340838f763bc64"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4-month-6/index.html",
+      "sha256": "dc74e1209ed985ae82786f54b39da76e5f2ffaec2497ca96c4c6386529e34c81"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4-month-7/index.html",
+      "sha256": "e5e76d0c3adda78d40c93206d3c64455f3a1d26b17d2e72ab58582c5976ad380"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4-month-8/index.html",
+      "sha256": "d5c1866140c1aca4dc2d608cf0f7671642f10ddbe3d67d5e231a90a180551cad"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4-month-9/index.html",
+      "sha256": "0a124ea23661cfc838e95f3d6f645658e74dbe1e94efc37f0007d72323ded0ce"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-4/index.html",
+      "sha256": "21335ab44e338dd09e3560cad5731f351ebbc632a512825688309c5aeac6b04e"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5-month-1/index.html",
+      "sha256": "b7bb0f6ab58006142a2f11ab87bd9d48b05b05b5ea19b2a2d7927e7b29d7967b"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5-month-2/index.html",
+      "sha256": "03f8636846307401b8bbe789ee8d4ce9432b1ce2f5c9d8a0955ec66c0ecf261a"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5-month-3/index.html",
+      "sha256": "b68fd9762e538c01ea8cae223c5558820606a22d9703014873f7cf0b721b4c00"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5-month-4/index.html",
+      "sha256": "f702ad6c3692ef92e2d6694e1ad06ec834099282e92e2ece779f985bbb7023cb"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5-month-5/index.html",
+      "sha256": "b7e044e38325c6fb8086d2a2f39b4942aa408ac04b1d87e11ae5c4fede0d0378"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5-month-6/index.html",
+      "sha256": "ff1748a8cd4085bd31530189f40e29c8c43ce25036df70785d183ffc75c109c0"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5-month-7/index.html",
+      "sha256": "3c41c79e0b76701da58380ac0f722a7d3adffc69b137ca64ea8dda012ec80ba3"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5-month-8/index.html",
+      "sha256": "2f055cf6e51cb06a2fc4dc2a614dcb6d9dff0f28c4c58e56bce08be9cbc17517"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5-month-9/index.html",
+      "sha256": "88e2e0c444ca0167fb883a1adb89b4096d12b1342eaf040fe497bee128c8f24f"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-5/index.html",
+      "sha256": "455a142d1776ac833442afaaf85e62bcad8cb37403cb16b40fb9ffb572aa8dd1"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6-month-1/index.html",
+      "sha256": "156c2875ccd8a79f8abb4d0e4b319b4303125cbd6a6424961f80d0c5a515d0b5"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6-month-2/index.html",
+      "sha256": "9bfcc44e0ee052a8c836e2d333f117646ea144461501cae85a98367bf199e185"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6-month-3/index.html",
+      "sha256": "0a52b010862e06b053a2018899f6effb24e7c100e1af4d34087678efe1c67827"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6-month-4/index.html",
+      "sha256": "8864728c5082191da809d926839d74bc27aa1873048deec0a73f1b27b0f0c02b"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6-month-5/index.html",
+      "sha256": "5659f85308fe6dc942b505716ddde60304ccaf85964370c668276284b3de47ed"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6-month-6/index.html",
+      "sha256": "546e5506036e8dfe5274054a5892222b22d21259ae552762b219b0fc17b72139"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6-month-7/index.html",
+      "sha256": "11ff1e240609e52af44fed5204c52fcb61bd9c3de63584221e6e513a40c9c037"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6-month-8/index.html",
+      "sha256": "d82c81c20cbeb738f9ee2d9f61ad7fe73750a7fe96347acdf5ff1f8285d57750"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6-month-9/index.html",
+      "sha256": "3229314a31eb04efff0377b6592f38c2f039411e3ed4abd536c11093307f1ce2"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-6/index.html",
+      "sha256": "fb8dec6084bbd17521e10d59cad8390cacb920429ee3bed59dfa3cf947aae557"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7-month-1/index.html",
+      "sha256": "5c2a1428b0212bd14a32b981267ef4fd18df208207589a5d263c2bd8b2706030"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7-month-2/index.html",
+      "sha256": "a7f1ef4f49e7c0f9e4b9bcefca996873c5abd3d91633fb44b5aa91f072ff33dc"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7-month-3/index.html",
+      "sha256": "b4fcf20edcef2fcf7bdf01ea67e332a6b8992f3ef3b017d6d6f3a611ff1784ff"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7-month-4/index.html",
+      "sha256": "41cc8aa1b9c743417d8037afb2b4fd336c99bb515b657b352925b19bc0cb947a"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7-month-5/index.html",
+      "sha256": "07de5ed707de0242714c0051f9b61ca98d3f3e50aa4c4c6b31ee8d959cf357b7"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7-month-6/index.html",
+      "sha256": "36ff4f4fa4760cbb3c19d853127f741108afd770e661398783f502fe291304ce"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7-month-7/index.html",
+      "sha256": "2f3585c8f2553bafe0dabb52f1fa7bc7842c0d5fd7195c1943c633342e2d090a"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7-month-8/index.html",
+      "sha256": "8134227815a57359e485bffb23e3a99f49636c2cde960f27490f8dbc3e140c20"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7-month-9/index.html",
+      "sha256": "717976199360470a96bc7c728f90da6b18ecb8568d0436e0e5744e4a00c2620e"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-7/index.html",
+      "sha256": "b9ea4e82c273db25a7ce5c43e3aa8efe36a9a4aeb5f9c072190790f70e4e29e2"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8-month-1/index.html",
+      "sha256": "2f0692c199bdbb4f98ad4dda45c214a4e15b19984ed12f812edb9e847160c864"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8-month-2/index.html",
+      "sha256": "3eaa2f46613975e0ee182288e00f190faac7e4a4eb388e056e5a313d409a0913"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8-month-3/index.html",
+      "sha256": "d9e0d6579bc8da8923d2f390fd7ed653d78dd9665e9fb253a5ae32bf2646c740"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8-month-4/index.html",
+      "sha256": "dab52d5970a745c3b42423a5d685676c750720aaa9e83846fee070f0cd5c24f1"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8-month-5/index.html",
+      "sha256": "db65c8313030d4fd74f096a540fb3c2ce46a161aa6c450f1d094bd13c3d2a2f9"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8-month-6/index.html",
+      "sha256": "889e58d063d4f50d165fd70cf127b96d32c8f375ebed6da5e935c83942d6ac3e"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8-month-7/index.html",
+      "sha256": "4b1f36ade881b1cf7a5756254f94d9f6726fea3323f004dc4bf9df65b100a607"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8-month-8/index.html",
+      "sha256": "74935a35563552b70643005a1187705d8d8407d6676dfbd26d4ebe196149d560"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8-month-9/index.html",
+      "sha256": "b068bc5bc0766e13ae1cd4946e6892effa3b92f8a41a2254e1f4f7253b2c51d1"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-8/index.html",
+      "sha256": "3c90823633a551b4e9ecb4625107c47ab01f26cbcee12a35f667865dbe73f904"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9-month-1/index.html",
+      "sha256": "748d254df5abf0053a15eac42e33adda24aae49aa3a6a45e94497d30245b7d6e"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9-month-2/index.html",
+      "sha256": "1bea94d2384f9d2060af7315553571fd60c10a5714ddcc3df69a02804810fdd5"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9-month-3/index.html",
+      "sha256": "38124a1f3761d09f5d2c6b0d1e0acf4155ca52856fa46ecfc47b45bed2c98648"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9-month-4/index.html",
+      "sha256": "6f4768e300b548d74f0592e002561e885d59339757e7cb65b2f47cdceac8a467"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9-month-5/index.html",
+      "sha256": "ba5cdc18307b6643fa561d029cfce71da92f93f214e4ff6e1b2f6e67458f1ede"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9-month-6/index.html",
+      "sha256": "59297908ae2db6d1ca4597b5ee7eb49fc110e92259363346c4e6117fe45b2674"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9-month-7/index.html",
+      "sha256": "7c231bdfe630ba66d79a769d371eb2066cda46a13aa4e5ec53cbae1e5a490ee6"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9-month-8/index.html",
+      "sha256": "1f55957d4c6903528ff2a42e37251d3919963f63c76495ee5153ccbf1e627471"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9-month-9/index.html",
+      "sha256": "f4981482383e5149a90bf9f582f56207e5d742ec76ebe068938a59e849f59826"
+    },
+    {
+      "path": "guide/enciklopediya-prognozov/year-9/index.html",
+      "sha256": "5d08d30af08508fd0d154ca7cb4f854d56f50b488f60b2539672c3d5bfed834b"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/budushchee-otnosheniy/index.html",
+      "sha256": "f8ade3f1ece778a9d37bc941e497f4f4a14e028f3fb607b4ad26c8ed4b510fa5"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/byt-i-sovmestimost/index.html",
+      "sha256": "f48094d6e44d62d0497a8076b09700a924713d9048f2f1f0789e2ded1d0f848d"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/dengi-v-pare/index.html",
+      "sha256": "10d16755b9456c4c0cec866855021743b67bc9de950783481b0c960403fad207"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/emocii-v-pare/index.html",
+      "sha256": "bd81cb522964967c880538b0b38e8beab93d50caf7fc34f91ccff5e14f3ffc9a"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/emocionalnye-kacheli/index.html",
+      "sha256": "eb97daa3ff0fbfb5c59410aa14b9473039ca9b4151f9f529c30dfee0b0b4bb5a"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-1/index.html",
+      "sha256": "ca1f703b761de0ba27811a271881c1bc86256e4b597ccd35409f1361fc808a34"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-10/index.html",
+      "sha256": "050779115ea6bda46071caa0aa798dfd55e632da3858f63b0a4b636f94cfa27c"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-11/index.html",
+      "sha256": "26beb340cbfbf3de15e8c26b33e5bd473a31fdb773006cf1903849ab83cea6c2"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-12/index.html",
+      "sha256": "95084fcdf0db3946c93a282e66fd582728bfca97dd96b192f2c6c0d0b4a5cc5e"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-13/index.html",
+      "sha256": "e7d9ee2acdadeb4fed7a42c0248391d44499de5a22a29bc3f1db661137de68c4"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-14/index.html",
+      "sha256": "f48297c0cd9102d4e6226f7c2cf10f0416da50b0c786033d0743d61c3b366a63"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-15/index.html",
+      "sha256": "238c481939092e84bcf8b0635f9f827dea563e01419c96b4e905a8248034349a"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-16/index.html",
+      "sha256": "1d51bc79594297106a141434a729afdf373927d895d048aabe4b35baf869c538"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-17/index.html",
+      "sha256": "9a5d99f35362c6767b2583cc0fcfdd6034c18a61e86d97897022910cf09b7f5f"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-18/index.html",
+      "sha256": "de33ef5b632524b1a16c6df9959fc3bf78935a0f2526bf848445eff023a2e4b9"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-19/index.html",
+      "sha256": "46ea0436c254224eafcac8daf2d8f99a0c544fc37ccbc1ddbb1fb6e61fd5e700"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-2/index.html",
+      "sha256": "4f999b9b7539e20b9c578b160185467862c79c3ce913e73d4a9092b14dcb61b3"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-20/index.html",
+      "sha256": "92a023c70b25cb2e2fe0649b7ec4cc6bbd5259d80f35c292339d17e02fc2be5c"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-21/index.html",
+      "sha256": "5393fa97d11c12378937228aa5afc1eb8a5e4d4ee841b8a19e7c33e318c00000"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-22/index.html",
+      "sha256": "211766ce04379f9b27c68b3416b5e3bc9ed20e1f1c81023c8f842b4a1a5e6044"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-3/index.html",
+      "sha256": "0660dfc5c5789405074021cec2183eb5e93d01d8b5fc3d1cc07b220f77892899"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-4/index.html",
+      "sha256": "c6ae59fd8fee4574c548bc50737e3cf3fa23eb1aef75a2d4e5462e857b6fd6dd"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-5/index.html",
+      "sha256": "245992b1554f98c6fc81386e2d429383d7ddf69144ac796b6f83c1d4631b4448"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-6/index.html",
+      "sha256": "51aceadd2d0e63323938f85b75624afe5b24c9c17d6e8eefbe1d697ee560f48a"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-7/index.html",
+      "sha256": "b499e58f34344f62c6c350148cf138cbc787afb230ce7a7aca1ed932c88a6c86"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-8/index.html",
+      "sha256": "3b9575c946663919dd142b2c345768d5b41521fcf5c698e86975bcaab15d37ef"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/energy-9/index.html",
+      "sha256": "aaf3c0f7b629d029abe82a3d6d460e50938efe4b3028acbbc91396a7f4d5e53c"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/index.html",
+      "sha256": "ab7128cccc864f43176c30ddf5951051addf3239781901500f5182d7fc818c7d"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/iz-za-chego-ssory/index.html",
+      "sha256": "765b980f78fd155a4259a58863213ce8b3a58315811b8fcea2d0f9f787af0be9"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/kak-vyvesti-v-plyus/index.html",
+      "sha256": "e45d7353c833ccef1b679940b270f28a98f85d580f5624cecda3947fa7669555"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/pochemu-tyanet/index.html",
+      "sha256": "3f5ef252f41f883476089fb91e62629baa333672fb9858288fb2db515581f8aa"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/stoit-li-prodolzhat/index.html",
+      "sha256": "ebefdef6ed09b25d59ca3abfb38260c7671418eee89cc95cd803c0b23045ac27"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/strast-i-blizost/index.html",
+      "sha256": "f3c588b62c8244117bc10dc220c38f0be2cfeb9c6473f3e4cf8bbb00df3eb90b"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/uroki-otnosheniy/index.html",
+      "sha256": "be7560e431d9604e3832ec39a8f6dddd4333a9f81a7f33d8a90aa9bdccc4997d"
+    },
+    {
+      "path": "guide/enciklopediya-sovmestimosti/zachem-vy-vstretilis/index.html",
+      "sha256": "a5ff13f10a9f470708116c11e296068442f42beb67f2c44f051967136798bd3a"
+    },
+    {
+      "path": "guide/finansovyi-potencial/index.html",
+      "sha256": "51c4549a52d3c7039885bc977c749999df9eb57fced85997962bd03c0723f0aa"
+    },
+    {
+      "path": "guide/guide.css",
+      "sha256": "89b29b6713da6d5361e66eb7b2e8b8587191ae7d9d6d8398703e9bbf16616c13"
+    },
+    {
+      "path": "guide/harakter-muzhchiny/index.html",
+      "sha256": "88437ea8bfe9660d52707856a343c35aa9913c442f8fba28414bd495cc4d48eb"
+    },
+    {
+      "path": "guide/horarnaya-numerologiya/index.html",
+      "sha256": "a3f9525e6ec0a6e917d332af0603e91585ac24f67ff9f94532adb9684b33edf4"
+    },
+    {
+      "path": "guide/images/childhood.webp",
+      "sha256": "cb8087e5f92b894315d41f54d8b5cdd841913816e10ce869e70ccef735f92b58"
+    },
+    {
+      "path": "guide/images/new-season.webp",
+      "sha256": "0ee0398fe7291a670c9bc8eea2bacec9f740f19b71d66b76d998e65e2bd53277"
+    },
+    {
+      "path": "guide/images/quiet-life.webp",
+      "sha256": "6a0ad9e939327e048e493d083738338d51e7afa587027e33d34825b55a42192a"
+    },
+    {
+      "path": "guide/images/tatiana-journal.webp",
+      "sha256": "a96664ea96aceb8354715aeea7634ca0fa03ce119a20200352e9bee5a255e3ea"
+    },
+    {
+      "path": "guide/index.html",
+      "sha256": "f3eeb3aaf1c311bc489abc6fe20b72f183a0b755f1c94ec009b3e13e4ac1bf49"
+    },
+    {
+      "path": "guide/journal.css",
+      "sha256": "c5999fe5d1d93c5c4d3cd8cad7f47bffb0a8ab3604cf275d4c0c3676575a5fcf"
+    },
+    {
+      "path": "guide/karmicheskie-programmy/index.html",
+      "sha256": "a30b4c85cbe5878a48666f13bf80328226e0428e52d7ec67a7bf961b3471d402"
+    },
+    {
+      "path": "guide/karmicheskii-hvost/index.html",
+      "sha256": "6d9f138583c178486cc3c3ee172f536bd2a2a2973b76c9c28f2574dce61477ef"
+    },
+    {
+      "path": "guide/klassicheskaya-numerologiya/index.html",
+      "sha256": "0c5e27898edfacf2d04cc611d5e7705fbfd69758c8eecd6f484790c97984ee40"
+    },
+    {
+      "path": "guide/kod-deneg/index.html",
+      "sha256": "d1d734507934b4cf8a55e89568bee88017959c9df0657f996a3b2415b28cfe52"
+    },
+    {
+      "path": "guide/kvadrat-pifagora/index.html",
+      "sha256": "d906cf4e1e762864d643aafa3307a02e93190a285e846338cef392efbe774b58"
+    },
+    {
+      "path": "guide/lichnyi-den/index.html",
+      "sha256": "82415b2c3b2ea1044aec8cedc8c6baf43a71b4102baaa42d1365e17631c3cfcc"
+    },
+    {
+      "path": "guide/lichnyi-god-po-date-rozhdeniya/index.html",
+      "sha256": "cc680bbc1898fa238ac24c1e8deecfa00d589940635050498e923eda37da0894"
+    },
+    {
+      "path": "guide/lichnyi-mesyac/index.html",
+      "sha256": "cd8a14f02b29cf364ecd0b3db26b40d1e4dcfa97f43c4b916827c3f2eda67e46"
+    },
+    {
+      "path": "guide/magazine-20261126.css",
+      "sha256": "d66747e9d24c518227c2554024b334281fb77fb9f57379904d0f3e7efb8c3dcc"
+    },
+    {
+      "path": "guide/matrica-sovmestimosti/index.html",
+      "sha256": "2d7a38daeb06814099721cc72674565b874a155695fd8555b3e22c0f17b44c17"
+    },
+    {
+      "path": "guide/matrica-sudby/index.html",
+      "sha256": "04fe574d3c87a88af11e2b8b5d34d756505aa49dbde2eee67aadb9d783a421ad"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/index.html",
+      "sha256": "5c91672d7405bc91a81f27aee6ea653885ced0680490241a5c05fa338717e6b7"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/care/index.html",
+      "sha256": "2e6ae0951a5524539d92408703de86df9569d14813a78d1d92b83b91260bbce8"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/children/index.html",
+      "sha256": "9383123add02fedbccf315ad6a278a30af3473325e95470189ba083d35b950dc"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/conflict/index.html",
+      "sha256": "6bcbd3248749671e4d70b89beacdc9410bbc1e1e5ab7a8162f7df3eb9236dad7"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/home/index.html",
+      "sha256": "2d0a79e41c49f9590f2062a84edf7fe51a997341a684292af55dde0c12d47ebf"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/household/index.html",
+      "sha256": "a11fcd71d8e2745fa1a0c6300cc5a40d24cbab87fb0a93be51f078539f63207f"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/independent/index.html",
+      "sha256": "832912eb6717adc563d9a54706c1da93d2e523b57a0bf28e56c787e57bc258e7"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/money-at-home/index.html",
+      "sha256": "2a28a6804b414a19e8a60438e73133b392de411c184faa48846695d79de7af9e"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/plans/index.html",
+      "sha256": "73de0f6f094a68192e933978fa2a6003579760f94ed2b9c7e0de987851ecc3ea"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/roles/index.html",
+      "sha256": "44a7fee0f665c26cb8f1b2b89a07a3a53f850bea2fef72a7be091aa4061d0e63"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/family/vacation/index.html",
+      "sha256": "1b42cdbf5a0de403d9654eda403c056bd249afede05852088895b54df3d787b7"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/abuse-signal/index.html",
+      "sha256": "a8501cc6622358b32b5ab6d5e81c921ec02a5de1f2664e0864fffe314abc6d3a"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/apology/index.html",
+      "sha256": "da40df34dc7c96e63a4071483303439252262040471b939d779b48c1ff4740bd"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/argument/index.html",
+      "sha256": "3ead206309cb94ea92af171860e832fc836aaa1059778498e5bdb460798cfe4d"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/calm-or-swings/index.html",
+      "sha256": "6a62b83ab613ce30923907df6fc33e58a04c0c7fd148050c046f418c1d3bcc03"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/care-or-control/index.html",
+      "sha256": "3afb06e74c46b61380c16d898d847ecde6b8ac42cbee10c01c4bd8cd76910c02"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/hero/index.html",
+      "sha256": "f06e01ed017dc1c1262153286f5e9336d2314df1caac690e66bce48965e57f6c"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/jealousy/index.html",
+      "sha256": "64e29e8a22c1405208f33f6685f3c74818c7ac34029de4fda994f53b69c55e31"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/say-no/index.html",
+      "sha256": "f71cb3e4b2fafe0c955a7eae06e27a73399f44c4f79b74d06eb649a6b85ad57d"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/support-or-cause/index.html",
+      "sha256": "b1c61c2d224a9560831f134423241849f2102d2108e977286c54f33b095ac3bc"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/flags/weak-place/index.html",
+      "sha256": "2244e16e4a8bf20d663f4a33442401a9ba0d364d703e46c4ee5969093b456701"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/index.html",
+      "sha256": "d8c33cb3b243b6b0c07f2a5093f41d6fa6023b4b13a5dc4eb39c396276e1bcfd"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/after-mistake/index.html",
+      "sha256": "ae603045b976ff1a0a9ebf5788092754df3039816c649199563700a0c10e9d4d"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/ex/index.html",
+      "sha256": "623dbab1056996b2aace1a5d5dd74d2d4ba1dd39c1771d5a32c99ca7915a31ac"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/faithful/index.html",
+      "sha256": "41458ee88ef8419aea9dd0f42c1d2209a92788f3a061e4933532247e822ca215"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/flirt/index.html",
+      "sha256": "eb91d55fe753fb118d47ee0c3f218688b40df715b47466ab883d16b3dae5c66b"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/options/index.html",
+      "sha256": "16f9baa176893587f4f7c4b5c34ef490010b29b3557e250edbdddc886022ace1"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/physical-or-emotional/index.html",
+      "sha256": "fbc0c671bfdf077beca408c3fdd9c1a6efa78ad8257755761f7e62b7a59b5d41"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/return/index.html",
+      "sha256": "87e6c6ce3af7bb821f258de27e9610e59e6b23b0d039add57d3ddcce306b80c1"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/secrecy/index.html",
+      "sha256": "cac47217749f5b8ae7874ed8835ff2481ca8e4680df06d00b8380e69abbbd1f5"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/temptation/index.html",
+      "sha256": "51eb1a9699d081ae538f1d4145ccf5b07cd62ba745d37ec42d808b04c3f02e83"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/infidelity/trust/index.html",
+      "sha256": "ea7379b007aace9b4dd65780bf47886680898132546a3f59a098ee080cc881bc"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/after/index.html",
+      "sha256": "b55efdde988b9c31abb764f5222cfc1ddafeb5efb7895dc9dd4d14e65b2c8159"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/boundaries/index.html",
+      "sha256": "18637a4263db77b4b6a2b85b2510cead9a470d014cb058a3138cbce8ae46195f"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/closeness/index.html",
+      "sha256": "e833d13064df7a254d91c0f8cd298599aa973a9bc3682a92d743f37f1e34a96f"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/compatibility/index.html",
+      "sha256": "7d2e2c09bd73beb451bdeb1b4e0ec6a2b27a8fb8156250cf36355a36014a67f0"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/desire-talk/index.html",
+      "sha256": "afd319072f78b54a39553e7110186e699668ac9ba27a03bcb495caeb6d93c779"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/fire/index.html",
+      "sha256": "6e30387342f722afa74dfc05fbdf884f34049146ff09af2b1d32f450ef819ace"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/her-pleasure/index.html",
+      "sha256": "e656bfa04e8f80437701e4172f8aa863973791240890c68f19e28b96684e602b"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/initiative/index.html",
+      "sha256": "8fc9bdff8ff621f0b4b7fc8e9a8a02c3e01b4cc2d001f59a70218093b8585c1d"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/pace/index.html",
+      "sha256": "153bbe2324a33ac4101a70272dc44276fcbc72c8eed8137d21acd2c890396bc0"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/intimacy/tenderness/index.html",
+      "sha256": "e7581e7c6565dc5239806f1d6d99088164b8ebe2071f52dbea9bc294dd22e733"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/accept-love/index.html",
+      "sha256": "450ec33b096313a9d2eb2dfd8615b7ccabcb4f2d24d043d580710f57ccd35a23"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/ask/index.html",
+      "sha256": "d829024327de1f068b1b8f66180e69363d34b2a325525e352ef4e50565453085"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/compliment/index.html",
+      "sha256": "df091b4394dec894a1e97463ab4b0ec43ac0610b9ade69011fe987d2b6a470e5"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/conflict-style/index.html",
+      "sha256": "5d2b83c0ba3ec57a95b176498fb8cdebf12b5fd0b78e8017ffadca0c37523889"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/criticism/index.html",
+      "sha256": "565bf909f096cba759511d4a17d2c6cd0dd067104b75a105ec499f518cdda7d4"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/distance/index.html",
+      "sha256": "76edbf1647d689c03f457bc2f1c1e348f722b97463dc17edf3acc4ec9ecdb7ad"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/how-to-talk/index.html",
+      "sha256": "c1a3a10797740c972b1612353b058115a0df37444ed4a755d4e393fe74114187"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/hurt/index.html",
+      "sha256": "c2b8344c6ddd366780aaa26a1f96ac3dea066aa07e047932c3d8afc466a4d509"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/love-language/index.html",
+      "sha256": "0754528961b7c15d93991c60ed9a7a3f412ea97790696d27d1c74d13ec3c23cc"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/language/show-love/index.html",
+      "sha256": "907ba05b6c46ed977efaa44f9e57d9a0cb139786e2ac8ba30d99cc56e0e0144d"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/adult-partner/index.html",
+      "sha256": "83066d9745dd813804883a8e3a2a57097f128c926a14263d22c3742d1d824ed9"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/family-or-triangle/index.html",
+      "sha256": "b1bad368b44a82038998d0c05d36804be61ed02622055e674cd9691aa344061e"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/first-step/index.html",
+      "sha256": "c7f466d190f1836d1b1b2ac9c1ad6032adc176f2e2379f12e85047e0f36cd7bc"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/hard-moment/index.html",
+      "sha256": "0eb78beab928825ec7467e4c61b8ad7765dfae8454ccd2b581a7ab132366d204"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/honest-or-disappear/index.html",
+      "sha256": "5b0eb8eefd03692cc325b25ddd0e55ac6fc899cef35074c47b8163cd9bf75079"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/love-or-attention/index.html",
+      "sha256": "52fd313980ee7de295b0fb135ec6ac6703f35f53dbc49da0d0151c19c55db079"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/near-him/index.html",
+      "sha256": "188d33bb754fdc2f8109007a4701124fc60b37970b6cca59cd5aa83d34a75a96"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/relationship-format/index.html",
+      "sha256": "d052b553e135be4aeed6103463e52e6832203e3f82d434711a8e52ab19aebe75"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/relationship-or-comfort/index.html",
+      "sha256": "ce3f11b44e98aedc7067a53c57eeb69a78d1999c853f4b0ef68a749648a794c5"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/love/romance/index.html",
+      "sha256": "392bde43a6d00459803d38e86358bb91f4371049cd40ba63466d6b14813567b5"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/celebration/index.html",
+      "sha256": "5e245fbc619186d1b1ffbd846600dc9df32d837e5fba8778a20b75b265c57c66"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/comic-verdict-money/index.html",
+      "sha256": "735bb1691f1312c5f886a2761f6abf867e23482ccf69c14291eacb15e319bb0c"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/courtship/index.html",
+      "sha256": "85c96c0eff85f44541763fe35413637ee438ad20597c2487844ac53a526e02a5"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/family-load/index.html",
+      "sha256": "15ebf9c285805ad847179c7ec6aed447630c1ae8b1d73d43f1a4e56d59ca62f2"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/generosity/index.html",
+      "sha256": "29f714c698e4d140d96d659bdb544f72497cdca2ea7d35b30caa6a3d27e42fef"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/gift/index.html",
+      "sha256": "1d2cfde6cbac42d8a2e50921e71d64d53266468fdcde58b9ad55888a847b02ed"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/provider/index.html",
+      "sha256": "0ab160befeea1c2c7f93fb9d15835f7ac01659c2cdb5e19e6cb59964771ac132"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/resource/index.html",
+      "sha256": "ddda7ccffe53abae609d8f405ed78761610da6ae76c00b342f602a73090e6c20"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/responsibility/index.html",
+      "sha256": "18e825d5b1cada2c61af386018ac8ab55e3b0d3a5eb782575a8a59aba6e52f2d"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/solve-or-create/index.html",
+      "sha256": "d44f6794e293065c6aa92a7100485ce3e02d05a87dc460705e4277f4d3aeadcc"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/money/words-or-deeds/index.html",
+      "sha256": "d1d330d6150c98372fa16480366184198cac9dcbc2b2c26d7687cb4265d04b52"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/beauty-and-flag/index.html",
+      "sha256": "ee4ae4a28ba9679e4022a38747bfbd608f14e29e13e35be142d3c8d8841fd522"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/best-side/index.html",
+      "sha256": "682de81c1d3aa90ccb09840b8ce154c2defd14efe8f966c2d25858043ffcd563"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/bottom-line/index.html",
+      "sha256": "5a423d6919ed2ebc796b7b6d782c96b4fbd7a60291c609acce50433d75e86286"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/check/index.html",
+      "sha256": "bc9536b0e6adb8420cc9c84aa96709d719c0923f6420903db3717cda516f763f"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/final/index.html",
+      "sha256": "df08c13f341ba969b9dcc13fc466a1e465697e13f9829257da825fd47ad4b74e"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/format/index.html",
+      "sha256": "9db8cd116197a8a9fbd66bcfd95ffaaefe9d030310c47d413aecd9104c017a55"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/his-need/index.html",
+      "sha256": "f3a6fdcf26fa809092c963c16b3055a28e76b915374ab0e8e1b0dbabcfcb248c"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/main-advice/index.html",
+      "sha256": "cefa8490f59d1ebb6e3ae951fc5d9bd24c5bf19ff7c4e9236f8218004b388538"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/weak-point/index.html",
+      "sha256": "a6b1b692624a8cc4f8b3cf30064964d2f0310820ca9e1846a34324214c2e17c3"
+    },
+    {
+      "path": "guide/muzhchina-red-flag/voprosy/verdict/worth-it/index.html",
+      "sha256": "1441b1e1ed3053a531598b4c4af75fa5a60b40c0685c214a049f421934671427"
+    },
+    {
+      "path": "guide/numerologiya-po-date-rozhdeniya/index.html",
+      "sha256": "7162da31bebc2de7cb7cdb0cffe531f02b17b9ccb34d1f2665a4d539e3697959"
+    },
+    {
+      "path": "guide/numerologiya-s-nulya/index.html",
+      "sha256": "e7b19a0f543215f48ef1348b8d41bb52981075a5c6fa74db0826051dde207b76"
+    },
+    {
+      "path": "guide/numerologiya-vremeni/dekabr-2026/index.html",
+      "sha256": "16305ec4efb650e3288c3cd7e7bf31f986c6e0439a050001a104f254cbadfd0c"
+    },
+    {
+      "path": "guide/numerologiya-vremeni/gonka-ii-v-god-edinicy/index.html",
+      "sha256": "756da75d94a8b0cfc10bfc3e4b8f8a875099ab689624954b47d08c773d7d5f7a"
+    },
+    {
+      "path": "guide/numerologiya-vremeni/index.html",
+      "sha256": "21604a2c390ac06fc237592b663ca6236fadcdd09351fbb3d52dcf7395bc82e2"
+    },
+    {
+      "path": "guide/numerologiya-vremeni/perehod-iz-2026-v-2027/index.html",
+      "sha256": "2d97dd80140a039860564aef434058b4c4fb56c7a893d68dbf6c056c6f443cdd"
+    },
+    {
+      "path": "guide/numerologiya-vremeni/pochemu-2026-takoy-slozhnyy/index.html",
+      "sha256": "48bc8da39a25be255cd4dd7c40d6aad60b092d81598c0abe529da17f89c1a240"
+    },
+    {
+      "path": "guide/numerologiya-vremeni/razvody-i-otnosheniya-2026/index.html",
+      "sha256": "8883ef8741e8f5892943b9d67ec3fe420eaf4940fbe4f1e8f37a2ce34f58921c"
+    },
+    {
+      "path": "guide/numerologiya-vremeni/yanvar-2027/index.html",
+      "sha256": "248a69d36801a455f788f86fe68744b11cdfd50fc1edc22202a4920961d19a3d"
+    },
+    {
+      "path": "guide/otnosheniya-po-date/index.html",
+      "sha256": "d7723e8d56a7ba9b7bb11768c6d1651baf1d27bd6a1730add1ce275f18422f05"
+    },
+    {
+      "path": "guide/prednaznachenie/index.html",
+      "sha256": "7d1e95043dc7cf96eb5b8a620e93d82fbad649aac9e73d49933590a4a0378ce8"
+    },
+    {
+      "path": "guide/prognoz-2027/index.html",
+      "sha256": "d581ca39173e220186313555f9e8e2140edcbe6fade542eae702e0435f09ab55"
+    },
+    {
+      "path": "guide/prognoz-na-segodnya/index.html",
+      "sha256": "78e8955d47a10b8a08b9224d24a457d38dac9a6164627fe1c1dc5e6904e59323"
+    },
+    {
+      "path": "guide/psihomatrica/index.html",
+      "sha256": "677670f34e5ea6150f96aa560d3cca87e6a0e5fbcb34b64ec25671063881fd49"
+    },
+    {
+      "path": "guide/razbor-goda/index.html",
+      "sha256": "35dd0b4df144caa071d69c76be982cc50b8aa93694196bd30b02cfb6b4e62aee"
+    },
+    {
+      "path": "guide/rebenok-po-date-rozhdeniya/index.html",
+      "sha256": "5a3b8d25a580610c2c2c04247c952ad79a67f8fb96b1e9bd011fe1001c3cf09b"
+    },
+    {
+      "path": "guide/red-flagi-v-otnosheniyah/index.html",
+      "sha256": "de243282d07903a5fad04bf5898998a54ae4e5df884695cb1d00918b3409410b"
+    },
+    {
+      "path": "guide/sovmestimost-po-date/index.html",
+      "sha256": "f0df8993f83c8df926bc8fbc522e6f43b897f5bef8f6e2ec8c70c3fc168ddf53"
+    },
+    {
+      "path": "guide/srochnyi-vopros/index.html",
+      "sha256": "4bbf783456db01a6e1f266af95b79a25d389e3972b6117966b0ddceba2dd73c4"
+    }
+  ]
+}
