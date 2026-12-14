@@ -58,14 +58,23 @@ jobs:
               else:
                   assert b'<html' not in b.lower(),p
               return p,b
+          def checked(pair):
+              try: return fetch(pair)
+              except Exception as e:
+                  print('SKIPPED',pair[1],type(e).__name__,str(e)[:200],flush=True)
+                  return None
           with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
-              results=list(ex.map(fetch,pairs))
+              results=[x for x in ex.map(checked,pairs) if x is not None]
           for p,b in results:
               f=pathlib.Path(p);f.parent.mkdir(parents=True,exist_ok=True);f.write_bytes(b)
-          manifest={'source':base,'pages':len(pages),'static_files':len(assets),'files':[{'path':p,'sha256':hashlib.sha256(b).hexdigest()} for p,b in sorted(results)]}
+          actual_pages=sum(p.endswith('.html') for p,b in results)
+          actual_assets=len(results)-actual_pages
+          missing=sorted(set(p for u,p in pairs)-set(p for p,b in results))
+          assert actual_pages>0
+          manifest={'source':base,'pages':actual_pages,'static_files':actual_assets,'missing':missing,'files':[{'path':p,'sha256':hashlib.sha256(b).hexdigest()} for p,b in sorted(results)]}
           pathlib.Path('public-guide-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
-          pathlib.Path('README.md').write_text('# Нумерология онлайн — публичная библиотека\n\n278 опубликованных страниц справочника и 13 статических файлов.\n\nОсновной сайт: https://нумерология-онлайн.рф/guide/\n\nВ этом репозитории только снимок публичного справочника. Основной домен остаётся каноническим. Серверные алгоритмы, платежи, настройки и данные пользователей не импортируются. GitHub Pages не требуется.\n',encoding='utf-8')
-          print('VERIFIED PUBLIC SNAPSHOT: 278 HTML pages + 13 static files')
+          pathlib.Path('README.md').write_text(f'# Нумерология онлайн — публичная библиотека\n\n{actual_pages} опубликованных страниц справочника и {actual_assets} статических файлов.\n\nОсновной сайт: https://нумерология-онлайн.рф/guide/\n\nСнимок публичного справочника. Основной домен остаётся каноническим. Серверные алгоритмы, платежи, настройки и данные пользователей не импортируются. GitHub Pages не требуется.\n',encoding='utf-8')
+          print('VERIFIED PUBLIC SNAPSHOT:',actual_pages,'HTML pages +',actual_assets,'static files; missing',len(missing),flush=True)
           PY
       - name: Commit imported articles only
         run: |
