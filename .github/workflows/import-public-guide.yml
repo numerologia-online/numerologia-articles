@@ -1,0 +1,79 @@
+name: Import published article library
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-public-guide.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download only published guide pages and approved static files
+        run: |
+          python3 -u - <<'PY'
+          import urllib.request as U, urllib.error as E, xml.etree.ElementTree as ET
+          import concurrent.futures, pathlib, re, json, hashlib, time
+          from urllib.parse import urlsplit
+          base='https://xn----8sbhhqijddjgdebdz2c2o.xn--p1ai'
+          def get(url):
+              for attempt in range(3):
+                  try:
+                      with U.urlopen(U.Request(url,headers={'User-Agent':'Numerologia public article archive/1.0'}),timeout=15) as r:
+                          assert r.status==200 and r.geturl()==url, 'unexpected redirect: '+url
+                          b=r.read(2000001)
+                          assert 0<len(b)<=2000000
+                          return b,r.headers.get('Content-Type','')
+                  except Exception:
+                      if attempt==2: raise
+                      time.sleep(2**attempt)
+          data,_=get(base+'/sitemap.xml')
+          urls=[x.text for x in ET.fromstring(data).iter() if x.tag.endswith('}loc')]
+          pages=[u for u in urls if u.startswith(base+'/guide/')]
+          assert len(pages)==278 and len(set(pages))==278
+          assets=['guide/22-energii/editorial.css','guide/22-energii/symbols.svg','guide/articles.js','guide/enciklopediya-sovmestimosti/topics.json','guide/guide.css','guide/images/childhood.webp','guide/images/new-season.webp','guide/images/quiet-life.webp','guide/images/tatiana-journal.webp','guide/journal.css','guide/magazine-20261126.css','guide/muzhchina-red-flag/voprosy/manifest-a.json','guide/muzhchina-red-flag/voprosy/manifest-b.json']
+          pairs=[]
+          for u in pages:
+              p=urlsplit(u).path.lstrip('/')
+              assert re.fullmatch(r'guide/(?:[a-z0-9-]+/)*',p),p
+              pairs.append((u,p+'index.html'))
+          pairs += [(base+'/'+p,p) for p in assets]
+          assert len({p for u,p in pairs})==291
+          def fetch(pair):
+              u,p=pair
+              b,typ=get(u)
+              if p.endswith('.html'):
+                  assert 'text/html' in typ and b'<html' in b.lower(),p
+                  assert re.search(rb'<meta[^>]*name=["\']robots["\'][^>]*content=["\']index\s*,\s*follow',b,re.I),p
+                  canon=re.search(rb'<link[^>]*rel=["\']canonical["\'][^>]*href=["\']([^"\']+)',b,re.I)
+                  assert canon and canon.group(1).decode()==u,p
+              elif p.endswith('.json'):
+                  json.loads(b)
+              elif p.endswith('.webp'):
+                  assert b[:4]==b'RIFF' and b[8:12]==b'WEBP',p
+              elif p.endswith('.svg'):
+                  assert b'<svg' in b,p
+              else:
+                  assert b'<html' not in b.lower(),p
+              return p,b
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+              results=list(ex.map(fetch,pairs))
+          for p,b in results:
+              f=pathlib.Path(p);f.parent.mkdir(parents=True,exist_ok=True);f.write_bytes(b)
+          manifest={'source':base,'pages':len(pages),'static_files':len(assets),'files':[{'path':p,'sha256':hashlib.sha256(b).hexdigest()} for p,b in sorted(results)]}
+          pathlib.Path('public-guide-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+          pathlib.Path('README.md').write_text('# Нумерология онлайн — публичная библиотека\n\n278 опубликованных страниц справочника и 13 статических файлов.\n\nОсновной сайт: https://нумерология-онлайн.рф/guide/\n\nВ этом репозитории только снимок публичного справочника. Основной домен остаётся каноническим. Серверные алгоритмы, платежи, настройки и данные пользователей не импортируются. GitHub Pages не требуется.\n',encoding='utf-8')
+          print('VERIFIED PUBLIC SNAPSHOT: 278 HTML pages + 13 static files')
+          PY
+      - name: Commit imported articles only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- guide README.md public-guide-manifest.json
+          git diff --cached --stat | tail -n 2
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Import verified public article library from canonical site"
+          git push origin HEAD:main
+          echo "PUBLIC REPOSITORY SNAPSHOT PUSHED"
